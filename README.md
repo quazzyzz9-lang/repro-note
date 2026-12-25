@@ -26,4 +26,4 @@ Research on open-source bug reporting highlights reproducibility, verification, 
 
 ## License
 
-LICENSE.draft contains proposed MIT text with no named holder. It is not a final license; clarify rights and licensing before treating the project as licensed open source.
+LICENSE.draft records that MIT is under consideration and links to a template. It is not a final license; rights and licensing remain to be clarified before treating the project as licensed open source.
