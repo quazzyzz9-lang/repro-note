@@ -4,7 +4,7 @@ A local-first workbench for turning observations into a clear, checkable bug rep
 
 ## Status
 
-Early local prototype, not yet published or validated with users. No claim is made that it reduces maintainer workload or improves report quality.
+Early prototype, now publicly available but not validated with users. No claim is made that it reduces maintainer workload or improves report quality. Licensing has not been finalized; see License below.
 
 ## Run and use
 
@@ -26,4 +26,4 @@ Research on open-source bug reporting highlights reproducibility, verification, 
 
 ## License
 
-LICENSE.draft contains proposed MIT text with no named holder. It is not a final license; clarify rights and licensing before publication.
+LICENSE.draft contains proposed MIT text with no named holder. It is not a final license; clarify rights and licensing before treating the project as licensed open source.
